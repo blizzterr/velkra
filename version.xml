@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <client>
-  <version>0.0.0</version>
+  <version>1.0.0</version>
+  <notes>prueba</notes>
   <user>blizzterr</user>
   <repositories>velkra</repositories>
 </client>
